@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+application-local.yml
+src/main/resources/blockchain/localhost.json
+.env
+data/
+
+CLAUDE.md
+*.md
+!README.md

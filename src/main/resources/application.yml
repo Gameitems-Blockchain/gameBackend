@@ -1,0 +1,30 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: gameitems-backend
+  config:
+    import: optional:classpath:application-local.yml
+  datasource:
+    url: jdbc:h2:file:./data/gameitems
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+gameitems:
+  cors:
+    origen-permitido: http://localhost:4200
+  blockchain:
+    rpc-url: http://127.0.0.1:8545
+    red: localhost
+    game-account-private-key: ${GAME_ACCOUNT_PRIVATE_KEY:}
+    contract-address:
+    arena-address:
+  juego:
+    niveles-por-piedra: 5

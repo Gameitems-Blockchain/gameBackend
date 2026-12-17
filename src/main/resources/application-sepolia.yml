@@ -1,0 +1,4 @@
+gameitems:
+  blockchain:
+    rpc-url: ${SEPOLIA_RPC_URL}
+    red: sepolia
